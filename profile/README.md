@@ -8,6 +8,7 @@
 
 <h1 align="center">Terraform Digital Ocean Modules</h1>
 <p align="center"><em>Reusable, secure, and production-ready Terraform modules for Digital Ocean</em></p>
+<p align="center">Maintained by <a href="https://clouddrove.com/open-source">CloudDrove</a>: 200+ open-source Terraform modules for AWS, Azure, GCP, DigitalOcean, Cloudflare and Hetzner Cloud.</p>
 
 ---
 
